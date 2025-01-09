@@ -4,6 +4,8 @@
 
 1. Clone this repository, and install using the following command.
 ```bash
+cd CMSIS-SVD
+git submodule update --init --recursive
 mkdir build
 cd build
 cmake -DCMAKE_BUILD_TYPE=Debug ..
