@@ -9,7 +9,7 @@ git submodule update --init --recursive
 mkdir build
 cd build
 cmake -DCMAKE_BUILD_TYPE=Debug ..
-cmake --build . --config Debug -j$(nproc)
+cmake --build .. --config Debug -j$(nproc)
 ```
 
 2. Now, move the executable to the bin directory.
